@@ -1,0 +1,65 @@
+body{
+font-family:Arial;
+margin:0;
+text-align:center;
+background:#fffafc;
+}
+
+header{
+background:#ffcad4;
+padding:20px;
+}
+
+nav a{
+margin:15px;
+text-decoration:none;
+color:#333;
+font-weight:bold;
+}
+
+.hero{
+padding:60px;
+background:#fff0f3;
+}
+
+.hero img{
+width:350px;
+border-radius:20px;
+margin:20px 0;
+}
+
+button{
+background:#ff8fab;
+color:white;
+border:none;
+padding:12px 25px;
+border-radius:25px;
+font-size:16px;
+}
+
+section{
+padding:60px;
+}
+
+.card{
+display:inline-block;
+background:white;
+padding:20px;
+margin:20px;
+border-radius:20px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+width:220px;
+}
+
+.card img{
+width:180px;
+height:150px;
+border-radius:15px;
+margin-bottom:10px;
+}
+
+footer{
+background:#ffcad4;
+padding:20px;
+margin-top:30px;
+}
